@@ -4,19 +4,21 @@
 
 <a href="https://github.com/prathyusha-majety"><img src="assets/typing.svg" alt="Rotating text: Backend Engineer, Full-Stack Developer, Applied ML Enthusiast, Building Scalable Systems, Exploring Cloud-Native Architecture" /></a>
 
-<a href="https://linkedin.com/in/prathyusha-majety"><img src="https://img.shields.io/badge/LinkedIn-prathyusha--majety-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-<a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/Email-majetynagaprathyusha%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/prathyusha-majety-6aa3ab1b4"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&color=0D1117&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzBBNjZDMiIvPjxyZWN0IHg9IjUiIHk9IjkuNSIgd2lkdGg9IjMiIGhlaWdodD0iOS41IiBmaWxsPSIjZmZmIi8%2BPGNpcmNsZSBjeD0iNi41IiBjeT0iNi4zIiByPSIxLjgiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTAuNSA5LjVoMi45djEuM2MuNi0uOSAxLjYtMS42IDMtMS42IDIuMyAwIDMuMSAxLjUgMy4xIDMuOFYxOWgtM3YtNS4zYzAtMS4yLS40LTItMS41LTItMS4yIDAtMS41LjktMS41IDJWMTloLTN6IiBmaWxsPSIjZmZmIi8%2BPC9zdmc%2B" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&color=0D1117&logo=gmail&logoColor=EA4335" alt="Email: majetynagaprathyusha@gmail.com" /></a>&nbsp;
+<a href="https://github.com/prathyusha-majety"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&color=0D1117&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
-## 👋 About me
+## Hi, I'm Prathyusha 👋
 
-Hi, I'm **S N V S L Prathyusha Majety** — Backend & Full-Stack Engineer with an interest in applied machine learning.
+I'm a backend and full-stack engineer and an MS Computer Science student at **Rutgers University–Camden**. Before grad school I was an Associate Software Development Engineer at **Publicis Sapient**, where I worked on a configuration management platform, eCommerce APIs and AWS Lambda/Glue data pipelines. I'm now pairing that backend foundation with applied machine learning, from healthcare fraud detection to peptide toxicity prediction.
 
-- 🎓 **MS Computer Science**, Rutgers University–Camden (2025–2027)
-- 💼 Former **Associate Software Development Engineer (ASDE-1)** at **Publicis Sapient** — worked on a configuration management platform, eCommerce APIs, and AWS Lambda/Glue data pipelines
-- 🔧 Work mostly with **Java, Spring Boot, Quarkus, GraphQL, AWS, Kubernetes** and Redis, plus modern full-stack tooling
-- 🧠 Interested in scalable backend systems, cloud-native and distributed architecture, and applied ML — computer vision and data-driven applications
+- 🎓 **MS Computer Science** @ Rutgers University–Camden (2025–2027)
+- 💼 **ASDE-1** @ Publicis Sapient: backend services, APIs and cloud data pipelines
+- 🔧 **Core stack:** Java · Spring Boot · Quarkus · GraphQL · AWS · Kubernetes · Redis
+- 🧠 **Interested in:** distributed systems, cloud-native architecture, computer vision and data-driven applications
+- 📫 **Reach me:** [majetynagaprathyusha@gmail.com](mailto:majetynagaprathyusha@gmail.com) · [LinkedIn](https://www.linkedin.com/in/prathyusha-majety-6aa3ab1b4)
 
 ---
 
@@ -72,12 +74,6 @@ Hi, I'm **S N V S L Prathyusha Majety** — Backend & Full-Stack Engineer with a
 ---
 
 <div align="center">
-
-**Let's connect**
-
-<a href="https://linkedin.com/in/prathyusha-majety"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-<a href="https://github.com/prathyusha-majety"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=prathyusha-majety&color=0d1117&style=flat-square&label=Profile+views" alt="Profile view counter" />
 
