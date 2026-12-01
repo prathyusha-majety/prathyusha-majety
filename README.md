@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="S N V S L Prathyusha Majety — Backend Engineer | Full-Stack Developer | Applied ML" width="100%" />
 
-<a href="https://github.com/prathyusha-majety"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=520&height=40&lines=Backend+Engineer;Full-Stack+Developer;Applied+ML+Enthusiast;Building+Scalable+Systems;Exploring+Cloud-Native+Architecture" alt="Rotating text: Backend Engineer, Full-Stack Developer, Applied ML Enthusiast, Building Scalable Systems, Exploring Cloud-Native Architecture" /></a>
+<a href="https://github.com/prathyusha-majety"><img src="assets/typing.svg" alt="Rotating text: Backend Engineer, Full-Stack Developer, Applied ML Enthusiast, Building Scalable Systems, Exploring Cloud-Native Architecture" /></a>
 
 <a href="https://linkedin.com/in/prathyusha-majety"><img src="https://img.shields.io/badge/LinkedIn-prathyusha--majety-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/Email-majetynagaprathyusha%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>

@@ -69,7 +69,6 @@ Scheduled GitHub workflows only run on the default branch, and GitHub may pause 
 | Service | Used for | If it is down |
 |---|---|---|
 | img.shields.io | Technology and contact badges | Badges show alt text |
-| readme-typing-svg.demolab.com | Rotating intro line | Line is missing; nothing else affected |
 | komarev.com | Profile view counter | Counter missing; delete the last `<img>` in README to remove |
 
 Everything else (dashboard, achievements, snake, banner) is generated or stored in this repository.
