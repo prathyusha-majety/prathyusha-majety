@@ -4,14 +4,14 @@ This repository is the GitHub profile README for `prathyusha-majety`. Two GitHub
 
 | Workflow | File | Generates | Published to | Schedule |
 |---|---|---|---|---|
-| Metrics | `.github/workflows/metrics.yml` | `assets/generated/metrics.svg`, `assets/generated/metrics-achievements.svg`, `assets/generated/habits.svg` | `main` (committed by the workflow) | daily 06:17 UTC + manual |
+| Metrics | `.github/workflows/metrics.yml` | `assets/generated/metrics.svg`, `assets/generated/habits.svg` | `main` (committed by the workflow) | daily 06:17 UTC + manual |
 | Snake | `.github/workflows/snake.yml` | `github-contribution-grid-snake.svg`, `github-contribution-grid-snake-dark.svg`, `github-contribution-grid-snake.gif` | `output` branch (force-pushed, one commit) | daily 05:43 UTC + manual + on change to the workflow |
 
 Until each workflow has run once, its images in the README show as broken. That is expected.
 
 ## 1. Create the `METRICS_TOKEN` secret (required, one time)
 
-**Why a personal token is needed:** lowlighter/metrics reads user-level data (contributions, activity, achievements). The built-in `GITHUB_TOKEN` is scoped to this one repository and cannot read that, so the metrics docs require a personal access token for the `token` input. `GITHUB_TOKEN` is still used — only to commit the generated SVGs.
+**Why a personal token is needed:** lowlighter/metrics reads user-level data (contributions, calendar, account statistics). The built-in `GITHUB_TOKEN` is scoped to this one repository and cannot read that, so the metrics docs require a personal access token for the `token` input. `GITHUB_TOKEN` is still used — only to commit the generated SVGs.
 
 1. Go to **GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic)**
    (https://github.com/settings/tokens/new).
@@ -53,7 +53,7 @@ Scheduled GitHub workflows only run on the default branch, and GitHub may pause 
 - **Snake:** branch `output` exists and contains the three files. This URL should show the animation:
   `https://raw.githubusercontent.com/prathyusha-majety/prathyusha-majety/output/github-contribution-grid-snake-dark.svg`
 - **Metrics:** `main` has new commits `chore(metrics): update assets/generated/metrics.svg [skip ci]`, and `assets/generated/` contains both SVGs.
-- **Profile:** open https://github.com/prathyusha-majety — dashboard, achievements and snake render. Images are cached by GitHub's camo proxy; a hard refresh may be needed.
+- **Profile:** open https://github.com/prathyusha-majety — dashboard, coding habits and snake render. Images are cached by GitHub's camo proxy; a hard refresh may be needed.
 - **Failures:** Actions tab → the failed run → expand the failing step. Plugin warnings also appear inside the rendered SVG.
 
 ## 5. Known limitation: GitHub Events API change
@@ -66,7 +66,11 @@ GitHub removed the list of commits from `PushEvent` payloads in its Events API. 
 
 Coding habits are generated instead by `scripts/coding_habits.py`. It uses the commit search API (public, non-fork repositories, up to the 1,000 most recent commits) and the author timestamps, then writes `assets/generated/habits.svg`. Account totals (commits, PRs, issues, reviews) still come from the metrics header. Re-enable the plugins only once a metrics release fixes this.
 
-## 6. Customising
+## 6. GitHub achievements (profile sidebar)
+
+Achievements are shown by GitHub itself in the left sidebar of the profile, not in the README. They appear automatically once earned, provided **Settings → Public profile → Contributions & activity → "Show Achievements on my profile"** is enabled.
+
+## 7. Customising
 
 - **Timezone** for coding habits: `config_timezone` in `metrics.yml` (currently `America/New_York`).
 - **Languages:** computed by GitHub (linguist) from your non-fork repositories. Jupyter Notebook byte counts include notebook outputs and can dominate the chart; if you prefer to exclude them, add `plugin_languages_ignored: jupyter notebook`.
@@ -81,4 +85,4 @@ Coding habits are generated instead by `scripts/coding_habits.py`. It uses the c
 | img.shields.io | Technology and contact badges | Badges show alt text |
 | komarev.com | Profile view counter | Counter missing; delete the last `<img>` in README to remove |
 
-Everything else (dashboard, achievements, snake, banner) is generated or stored in this repository.
+Everything else (dashboard, coding habits, snake, banner, typing line) is generated or stored in this repository.
