@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-labelledby="t d">
+  <title id="t">S N V S L Prathyusha Majety</title>
+  <desc id="d">Backend Engineer, Full-Stack Developer, Applied ML</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="0.5" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1f2937" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="200" rx="12" fill="url(#bg)"/>
+  <rect width="1000" height="200" rx="12" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="999" height="199" rx="12" fill="none" stroke="#30363d"/>
+  <!-- decorative contribution-style blocks (purely decorative, not data) -->
+  <g transform="translate(820 52)" opacity="0.9">
+    <rect x="0" y="0" width="16" height="16" rx="3" fill="#0e4429"/>
+    <rect x="22" y="0" width="16" height="16" rx="3" fill="#26a641"/>
+    <rect x="44" y="0" width="16" height="16" rx="3" fill="#006d32"/>
+    <rect x="66" y="0" width="16" height="16" rx="3" fill="#39d353"/>
+    <rect x="0" y="22" width="16" height="16" rx="3" fill="#006d32"/>
+    <rect x="22" y="22" width="16" height="16" rx="3" fill="#161b22" stroke="#30363d"/>
+    <rect x="44" y="22" width="16" height="16" rx="3" fill="#39d353"/>
+    <rect x="66" y="22" width="16" height="16" rx="3" fill="#0e4429"/>
+    <rect x="0" y="44" width="16" height="16" rx="3" fill="#161b22" stroke="#30363d"/>
+    <rect x="22" y="44" width="16" height="16" rx="3" fill="#26a641"/>
+    <rect x="44" y="44" width="16" height="16" rx="3" fill="#0e4429"/>
+    <rect x="66" y="44" width="16" height="16" rx="3" fill="#26a641"/>
+    <rect x="0" y="66" width="16" height="16" rx="3" fill="#39d353"/>
+    <rect x="22" y="66" width="16" height="16" rx="3" fill="#006d32"/>
+    <rect x="44" y="66" width="16" height="16" rx="3" fill="#161b22" stroke="#30363d"/>
+    <rect x="66" y="66" width="16" height="16" rx="3" fill="#006d32"/>
+  </g>
+  <text x="48" y="70" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#39d353">~/prathyusha-majety $</text>
+  <text x="48" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="1.5" fill="#f0f6fc">S N V S L PRATHYUSHA MAJETY</text>
+  <rect x="48" y="126" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="48" y="156" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#8b949e">Backend Engineer  <tspan fill="#30363d">|</tspan>  Full-Stack Developer  <tspan fill="#30363d">|</tspan>  Applied ML</text>
+</svg>

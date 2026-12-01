@@ -1,0 +1,50 @@
+# Generates the contribution snake from the GitHub contribution calendar.
+# Docs: https://github.com/Platane/snk
+# Output is force-pushed to the `output` branch (no history bloat on main).
+# Only the built-in GITHUB_TOKEN is used; no secrets needed.
+
+name: Snake
+
+on:
+  schedule:
+    - cron: "43 5 * * *" # daily, 05:43 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write # push generated files to the `output` branch
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    if: github.repository_owner == 'prathyusha-majety'
+    steps:
+      - name: Generate snake (SVG light, SVG dark, GIF)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.gif?color_snake=#39d353&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353&color_background=#0d1117
+
+      - name: Publish to output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          cp dist/* "$RUNNER_TEMP/out/"
+          cd "$RUNNER_TEMP/out"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update contribution snake [skip ci]"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+          ls -la
