@@ -33,8 +33,33 @@ jobs:
           exit 1
 
       # ---------------------------------------------------------------------
-      # Main dashboard: profile header, account stats, activity, coding habits,
-      # isometric calendar, languages. One wide SVG, like the reference layout.
+      # Coding habits: commits by hour / weekday from the commit search API.
+      # ---------------------------------------------------------------------
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Coding habits
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/coding_habits.py prathyusha-majety assets/generated/habits.svg America/New_York
+
+      - name: Commit coding habits
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/habits.svg
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "chore(metrics): update assets/generated/habits.svg [skip ci]"
+          git push
+
+      # ---------------------------------------------------------------------
+      # Main dashboard: profile header, account stats, isometric calendar,
+      # languages. One wide SVG, like the reference layout.
+      #
+      # Not enabled: the habits and activity plugins and the languages
+      # "recently-used" section. GitHub removed the commit list from PushEvent
+      # payloads in the Events API, and metrics v3.34 (latest) crashes on it.
+      # Coding habits come from scripts/coding_habits.py instead.
       # ---------------------------------------------------------------------
       - name: Main dashboard
         uses: lowlighter/metrics@v3.34
@@ -47,7 +72,7 @@ jobs:
           config_display: large
           config_timezone: America/New_York
           config_octicon: yes
-          config_order: base.header, base.activity+community, base.repositories, activity, habits, isocalendar, languages
+          config_order: base.header, base.activity+community, base.repositories, isocalendar, languages
           base: header, activity, community, repositories, metadata
           repositories_forks: no
           repositories_affiliations: owner
@@ -56,29 +81,12 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # C. Coding habits (computed from your recent public events)
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: classic
-          plugin_habits_trim: yes
-
           # E. Languages (computed by GitHub from your own non-fork repositories)
           plugin_languages: yes
-          plugin_languages_sections: most-used, recently-used
+          plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
           plugin_languages_threshold: 0%
-
-          # B. Recent public activity
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
-          plugin_activity_visibility: public
-          plugin_activity_timestamps: yes
-          plugin_activity_filter: all
 
           # Dark "midnight" theme. The classic template has no dark mode, so it is injected here.
           extras_css: |

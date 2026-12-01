@@ -24,7 +24,10 @@ Hi, I'm **S N V S L Prathyusha Majety** — Backend & Full-Stack Engineer with a
 
 <!-- Generated daily by .github/workflows/metrics.yml (lowlighter/metrics) -->
 <div align="center">
-  <img src="assets/generated/metrics.svg" alt="GitHub metrics dashboard for prathyusha-majety: profile, account statistics, recent activity, coding habits, isometric contribution calendar and language distribution" width="100%" />
+  <img src="assets/generated/metrics.svg" alt="GitHub metrics dashboard for prathyusha-majety: profile, account statistics, isometric contribution calendar and language distribution" width="100%" />
+  <br />
+  <!-- Generated daily by scripts/coding_habits.py (run from .github/workflows/metrics.yml) -->
+  <img src="assets/generated/habits.svg" alt="Coding habits: number of public commits by hour of day and by day of week" width="100%" />
 </div>
 
 ---

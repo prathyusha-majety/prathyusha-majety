@@ -4,7 +4,7 @@ This repository is the GitHub profile README for `prathyusha-majety`. Two GitHub
 
 | Workflow | File | Generates | Published to | Schedule |
 |---|---|---|---|---|
-| Metrics | `.github/workflows/metrics.yml` | `assets/generated/metrics.svg`, `assets/generated/metrics-achievements.svg` | `main` (committed by the action) | daily 06:17 UTC + manual |
+| Metrics | `.github/workflows/metrics.yml` | `assets/generated/metrics.svg`, `assets/generated/metrics-achievements.svg`, `assets/generated/habits.svg` | `main` (committed by the workflow) | daily 06:17 UTC + manual |
 | Snake | `.github/workflows/snake.yml` | `github-contribution-grid-snake.svg`, `github-contribution-grid-snake-dark.svg`, `github-contribution-grid-snake.gif` | `output` branch (force-pushed, one commit) | daily 05:43 UTC + manual + on change to the workflow |
 
 Until each workflow has run once, its images in the README show as broken. That is expected.
@@ -56,7 +56,17 @@ Scheduled GitHub workflows only run on the default branch, and GitHub may pause 
 - **Profile:** open https://github.com/prathyusha-majety — dashboard, achievements and snake render. Images are cached by GitHub's camo proxy; a hard refresh may be needed.
 - **Failures:** Actions tab → the failed run → expand the failing step. Plugin warnings also appear inside the rendered SVG.
 
-## 5. Customising
+## 5. Known limitation: GitHub Events API change
+
+GitHub removed the list of commits from `PushEvent` payloads in its Events API. lowlighter/metrics v3.34 (the latest release) still expects that list and crashes, so these parts are **disabled** in `metrics.yml`:
+
+- the `habits` plugin (coding habits),
+- the `activity` plugin (recent activity feed),
+- the `recently-used` section of the `languages` plugin.
+
+Coding habits are generated instead by `scripts/coding_habits.py`. It uses the commit search API (public, non-fork repositories, up to the 1,000 most recent commits) and the author timestamps, then writes `assets/generated/habits.svg`. Account totals (commits, PRs, issues, reviews) still come from the metrics header. Re-enable the plugins only once a metrics release fixes this.
+
+## 6. Customising
 
 - **Timezone** for coding habits: `config_timezone` in `metrics.yml` (currently `America/New_York`).
 - **Languages:** computed by GitHub (linguist) from your non-fork repositories. Jupyter Notebook byte counts include notebook outputs and can dominate the chart; if you prefer to exclude them, add `plugin_languages_ignored: jupyter notebook`.
