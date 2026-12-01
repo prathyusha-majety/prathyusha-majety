@@ -58,15 +58,6 @@ Hi, I'm **S N V S L Prathyusha Majety** — Backend & Full-Stack Engineer with a
 
 ---
 
-## 🏆 GitHub achievements
-
-<!-- Generated daily by .github/workflows/metrics.yml (lowlighter/metrics, achievements plugin) -->
-<div align="center">
-  <img src="assets/generated/metrics-achievements.svg" alt="GitHub achievements for prathyusha-majety, computed from account data" width="100%" />
-</div>
-
----
-
 ## 🐍 Contribution snake
 
 <!-- Generated daily by .github/workflows/snake.yml (Platane/snk), published to the `output` branch -->
