@@ -1,20 +1,90 @@
-# 💫 About Me:
-### Hi, I'm S N V S L Prathyusha Majety👋 Backend/Full-Stack Engineer<br><br>🔧 **Building:** Distributed backend systems — Java/Spring Boot, GraphQL/REST APIs, Kubernetes, Redis<br>🎓 **Currently:** MS Computer Science @ Rutgers University (2025–2027)<br>💼 **Experience:** ASDE-1 @ Publicis Sapient — config management platform, eCommerce APIs, AWS Lambda/Glue pipelines<br>🧠 **Interests:** Applied ML systems, computer vision (YOLOv8), backend architecture<br><br>📫 majetynagaprathyusha@gmail.com | [LinkedIn](https://linkedin.com/in/prathyusha-majety)
+<div align="center">
 
+<img src="assets/banner.svg" alt="S N V S L Prathyusha Majety — Backend Engineer | Full-Stack Developer | Applied ML" width="100%" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prathyu.sha_m) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prathyusha-majety) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Peter_Pan06) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:majetynagaprathyusha@gmail.com) 
+<a href="https://github.com/prathyusha-majety"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=520&height=40&lines=Backend+Engineer;Full-Stack+Developer;Applied+ML+Enthusiast;Building+Scalable+Systems;Exploring+Cloud-Native+Architecture" alt="Rotating text: Backend Engineer, Full-Stack Developer, Applied ML Enthusiast, Building Scalable Systems, Exploring Cloud-Native Architecture" /></a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Quarkus](https://img.shields.io/badge/quarkus-%234794EB.svg?style=for-the-badge&logo=quarkus&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 Stats:
-![](https://github-readme-stats.shion.dev/api?username=prathyusha-majety&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+<a href="https://linkedin.com/in/prathyusha-majety"><img src="https://img.shields.io/badge/LinkedIn-prathyusha--majety-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+<a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/Email-majetynagaprathyusha%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 
+</div>
 
-<!--### 🔝 Top Contributed Repo-->
-<!--![](https://github-contributor-stats.vercel.app/api?username=prathyusha-majety&limit=5&theme=dark&combine_all_yearly_contributions=true)-->
+## 👋 About me
+
+Hi, I'm **S N V S L Prathyusha Majety** — Backend & Full-Stack Engineer with an interest in applied machine learning.
+
+- 🎓 **MS Computer Science**, Rutgers University–Camden (2025–2027)
+- 💼 Former **Associate Software Development Engineer (ASDE-1)** at **Publicis Sapient** — worked on a configuration management platform, eCommerce APIs, and AWS Lambda/Glue data pipelines
+- 🔧 Work mostly with **Java, Spring Boot, Quarkus, GraphQL, AWS, Kubernetes** and Redis, plus modern full-stack tooling
+- 🧠 Interested in scalable backend systems, cloud-native and distributed architecture, and applied ML — computer vision and data-driven applications
 
 ---
-<!--[![](https://komarev.com/ghpvc/?username=prathyusha-majety&icon=0&color=0)](https://visitcount.itsvg.in)-->
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📊 GitHub dashboard
+
+<!-- Generated daily by .github/workflows/metrics.yml (lowlighter/metrics) -->
+<div align="center">
+  <img src="assets/generated/metrics.svg" alt="GitHub metrics dashboard for prathyusha-majety: profile, account statistics, recent activity, coding habits, isometric contribution calendar and language distribution" width="100%" />
+</div>
+
+---
+
+## 🧰 Technology stack
+
+<sub>Grouped by area. This is the set of tools I have worked with, not a proficiency ranking.</sub>
+
+| Area | Technologies |
+|:--|:--|
+| **Languages** | ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FFD43B) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=00599C) |
+| **Backend & APIs** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F) ![Quarkus](https://img.shields.io/badge/Quarkus-161B22?style=flat-square&logo=quarkus&logoColor=4695EB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![GraphQL](https://img.shields.io/badge/GraphQL-161B22?style=flat-square&logo=graphql&logoColor=E10098) ![REST APIs](https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&logo=openapiinitiative&logoColor=6BA539) ![Maven](https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=C71A36) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-161B22?style=flat-square&logo=redux&logoColor=764ABC) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square) ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-161B22?style=flat-square) ![AWS Glue](https://img.shields.io/badge/AWS_Glue-161B22?style=flat-square) ![AWS CDK](https://img.shields.io/badge/AWS_CDK-161B22?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Terraform](https://img.shields.io/badge/Terraform-161B22?style=flat-square&logo=terraform&logoColor=844FBA) ![Jenkins](https://img.shields.io/badge/Jenkins-161B22?style=flat-square&logo=jenkins&logoColor=D24939) ![Ansible](https://img.shields.io/badge/Ansible-161B22?style=flat-square&logo=ansible&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=FF4438) ![DynamoDB](https://img.shields.io/badge/DynamoDB-161B22?style=flat-square) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-161B22?style=flat-square&logo=elasticsearch&logoColor=00BFB3) ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=4FA9DC) |
+| **AI & ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![YOLOv8](https://img.shields.io/badge/YOLOv8-161B22?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=5C3EE8) ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF) ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=flat-square) ![MLflow](https://img.shields.io/badge/MLflow-161B22?style=flat-square&logo=mlflow&logoColor=0194E2) |
+| **Monitoring & Tools** | ![Prometheus](https://img.shields.io/badge/Prometheus-161B22?style=flat-square&logo=prometheus&logoColor=E6522C) ![Grafana](https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800) ![Splunk](https://img.shields.io/badge/Splunk-161B22?style=flat-square&logo=splunk&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-161B22?style=flat-square&logo=sonarqubeserver&logoColor=4E9BCD) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-161B22?style=flat-square&logo=gitlab&logoColor=FC6D26) ![Bitbucket](https://img.shields.io/badge/Bitbucket-161B22?style=flat-square&logo=bitbucket&logoColor=0052CC) ![Jira](https://img.shields.io/badge/Jira-161B22?style=flat-square&logo=jira&logoColor=0052CC) |
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack | Highlights |
+|:--|:--|:--|:--|
+| **[Peptide Toxicity Classification](https://github.com/prathyusha-majety/peptide-toxicity-classification)** | Classifies peptides as toxic / non-toxic from sequence data. | Python · scikit-learn · TensorFlow · PyTorch · ESM2 · PCA · SHAP | 30 experiments across 6 feature sets × 6 classifiers on a 6,387 / 1,126 train/test split. Best: **CNN + one-hot — 93.1% accuracy, MCC 0.829** (sensitivity 87.2%, specificity 95.4%). |
+| **[Medicare Fraud Detection — data pipeline](https://github.com/prathyusha-majety/research-maryam)** | Data-centric ML pipeline for Medicare Part B, Part D and DMEPOS fraud detection. | Python · CMS claims data · LEIE labels · NPPES crosswalk | Focus on data preparation, aggregation and enrichment for supervised learning. Modelling notebooks: **[medicare-fraud-pm](https://github.com/prathyusha-majety/medicare-fraud-pm)** (Part B). |
+| **[TaskVault](https://github.com/prathyusha-majety/taskvault)** | Privacy-first task manager that treats completed tasks as searchable long-term memory. | — | Designed as a "second brain" for what you did and learned, not just a to-do list. |
+
+---
+
+## 🏆 GitHub achievements
+
+<!-- Generated daily by .github/workflows/metrics.yml (lowlighter/metrics, achievements plugin) -->
+<div align="center">
+  <img src="assets/generated/metrics-achievements.svg" alt="GitHub achievements for prathyusha-majety, computed from account data" width="100%" />
+</div>
+
+---
+
+## 🐍 Contribution snake
+
+<!-- Generated daily by .github/workflows/snake.yml (Platane/snk), published to the `output` branch -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathyusha-majety/prathyusha-majety/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathyusha-majety/prathyusha-majety/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/prathyusha-majety/prathyusha-majety/output/github-contribution-grid-snake-dark.svg" alt="Animated snake eating the contribution graph of prathyusha-majety" width="100%" />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+
+**Let's connect**
+
+<a href="https://linkedin.com/in/prathyusha-majety"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:majetynagaprathyusha@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://github.com/prathyusha-majety"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=prathyusha-majety&color=0d1117&style=flat-square&label=Profile+views" alt="Profile view counter" />
+
+</div>
